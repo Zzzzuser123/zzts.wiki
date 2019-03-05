@@ -1,14 +1,20 @@
 
-如有疑问请及时与我联系。 邮箱：zzlfreak@126.com  电话：+8618922321406  
+如有疑问请及时与我联系。 邮箱：tyrionpeter@sina.com 电话：+8613610045692
 
-"道门儒仙" is a style of puzzle composed of beautiful characters and scenery, which enhances the ability to restore and improve memory.
+多人实时PK手游《再战屠沙》来袭，一起来攻城，独孤求败谁与争锋！游戏延续了端游一贯的经典玩法，自由约战、升级爆装，还融入了全新的游戏背景，各位勇士将在大秦陵墓中激情战斗。更有跨服争霸，炫酷坐骑，让你爱不释手，停不下来！
 
- How to play: One picture is divided into 9 pieces, the number of times is disturbed, one frame is moved each time, and the pattern is also used with the least time.
+游戏特色：
 
-《道门儒仙》是一款由精美人物和风景组成的拼图游戏，加强还原能力和记忆能力。
+——血战沙城——
+百万行会，万人攻城，朋友还是敌人？乱世出英雄，带领兄弟怒上沙城！
+——精英跨服——
+激情跨服英雄会、跨服大乱斗、跨服行会战、帝王古秘，激战各路高手！
+——炫酷外型——
+霸气武器装备、酷炫坐骑翅膀、靓丽足迹，打造最闪耀外观，闪亮登场！
+——属性相克——
+独有魂器，五行属性相生相克，72个魂器随心搭配，多样魂器百变战斗！
 
- 玩法：一张图片分为9块，打乱次数，每次移动一格，用最少时间还图案。
+隐私政策链接：
 
-隐私政策链接：https://www.jianshu.com/p/1009c78dfe88 
 
-用户许可和保护协议：https://www.jianshu.com/p/93666a2b4e56
+用户许可和保护协议：
