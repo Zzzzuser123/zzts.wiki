@@ -14,7 +14,7 @@
 ——属性相克——
 独有魂器，五行属性相生相克，72个魂器随心搭配，多样魂器百变战斗！
 
-隐私政策链接：
+[游戏隐私政策](https://github.com/Zzzzuser123/zzts/wiki/游戏隐私政策)
+[游戏许可及服务协议](https://github.com/Zzzzuser123/zzts/wiki/游戏许可及服务协议)
 
-
-用户许可和保护协议：
+![](https://s2.ax1x.com/2019/03/05/kXOXXn.png)
